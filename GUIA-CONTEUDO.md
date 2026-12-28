@@ -23,7 +23,8 @@
 - alt_text descreve a arte (texto que aparece nela).
 
 ## Como fazer a arte
-- Copie um HTML de fontes/ como modelo (usa ferramentas/base.css: fundo #111a2d, amarelo #ffc83d, fonte Inter, 1080x1350).
-- Topo: etiqueta (ex.: PERFIL NO GOOGLE) + @nathvogas_mkt. Rodapé: botão amarelo com chamada para o WhatsApp.
+- Copie um HTML de fontes/ como modelo (usa ferramentas/base.css: fundo #111a2d, rosa #ff5fa2, fonte Inter, 1080x1350).
+- Cor de destaque: rosa #ff5fa2 (desde 28/12/2026; não usar mais o amarelo das artes antigas).
+- Topo: etiqueta (ex.: PERFIL NO GOOGLE) + @nathvogas_mkt. Rodapé: botão rosa com chamada para o WhatsApp.
 - Gere: `node ferramentas/render.js fontes/AAAA-MM-DD.html AAAA-MM/AAAA-MM-DD.jpg` e confira a imagem antes de publicar (texto cortado, sobreposição, legibilidade).
 - Agenda: agenda/AAAA-MM-DD.json com "image", "caption", "alt_text".
